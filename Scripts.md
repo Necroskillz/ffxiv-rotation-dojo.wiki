@@ -32,15 +32,15 @@ Sets pet to specified name. Use for SNM.
 
 Starts pull timer from specified `value` (in seconds).
 
-### `skill_speed` `value`
+### `skill_speed` `<value>`
 
 Sets skill speed to specified `value`.
 
-### `spell_speed` `value`
+### `spell_speed` `<value>`
 
 Sets spell speed to specified `value`.
 
-### `party_size` `value`
+### `party_size` `<value>`
 
 Sets party size to specified `value`.
 
