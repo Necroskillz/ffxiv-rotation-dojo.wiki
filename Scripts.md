@@ -1,5 +1,3 @@
-# Scripts
-
 Scripts allow the user use a set of commands that can alter the starting state after `Reset`. This can be used to set resources/cooldowns/buffs & debuffs to simulate reopeners from a certain stage of a fight.
 
 ## Supported commands
