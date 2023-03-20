@@ -12,13 +12,13 @@ Scripts allow the user use a set of commands that can alter the starting state a
 
 Sets the specified `resource_type` to `value`. For the list of available resource types, check [here](https://github.com/Necroskillz/ffxiv-rotation-dojo/blob/master/src/features/combat/combatSlice.ts#L127-L177).
 
-### `buff` `<status_id>` `<remaining_duration>` `<stacks?>`
+### `buff` `<status_id>` `<remaining_duration?>` `<stacks?>`
 
-Applies a buff with the specified `status_id`. `remaining_duration` shouble be in seconds (e.g. `25.6`). `stacks` is optional. You can check id of statuses in the status tooltip.
+Applies a buff with the specified `status_id`. `remaining_duration` shouble be in seconds (e.g. `25.6`), if its not specified, the default for the particular status will be used. `stacks` is optional. You can check id of statuses in the status tooltip.
 
-### `debuff` `<status_id>` `<remaining_duration>` `<stacks?>`
+### `debuff` `<status_id>` `<remaining_duration?>` `<stacks?>`
 
-Applies a debuff with the specified `status_id`. `remaining_duration` shouble be in seconds (e.g. `25.6`). `stacks` is optional. You can check id of statuses in the status tooltip.
+Applies a debuff with the specified `status_id`. `remaining_duration` shouble be in seconds (e.g. `25.6`), if its not specified, the default for the particular status will be used. `stacks` is optional. You can check id of statuses in the status tooltip.
 
 ### `cooldown` `<action_id>` `<remaining_time>`
 
