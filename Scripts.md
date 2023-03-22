@@ -48,7 +48,7 @@ Sets party size to specified `value`.
 
 ```
 -- based on https://docs.google.com/spreadsheets/d/1vZarw6YpGzgVvIwSCdxWXj9rq6GYMhJIkZgSR3pZ0G8/edit#gid=806071409
-skill_speed 536
+skill_speed 436
 spell_speed 400
 party_size 8
 pull_timer 2.49
