@@ -22,6 +22,10 @@ Applies a debuff with the specified `status_id`. `remaining_duration` shouble be
 
 Puts the specified action on cooldown. To put gcd use id of any gdc action with no extra cooldown. You can check id of actions in the action tooltip.
 
+### `combo` `<action_id>`
+
+Sets a combo of `action_id`.
+
 ### `pet` `<name>`
 
 Sets pet to specified name. Use for SNM.
